@@ -1,0 +1,29 @@
+COMPANY NAME: Tata Consultancy Services (TCS)
+
+ABOUT:
+TCS is a global IT services, consulting, and business solutions organization delivering real results to global businesses. It is part of the Tata Group and operates in 46 countries.
+
+FOUNDED: 1968
+HEADQUARTERS: Mumbai, India
+CEO: K. Krithivasan
+
+SERVICES:
+IT Services, Consulting, Cloud Solutions, AI & Automation, Enterprise Solutions, Digital Transformation
+
+PRODUCTS:
+TCS BaNCS, ignio AI platform
+
+INDUSTRIES:
+Banking, Financial Services, Insurance, Healthcare, Retail, Manufacturing, Telecom
+
+REVENUE:
+$25 billion (FY 2025)
+
+EMPLOYEES:
+500,000+
+
+GLOBAL PRESENCE:
+46 countries including USA, UK, Germany, Australia, Singapore
+
+AWARDS & PARTNERSHIPS:
+Top IT service provider awards, partnerships with Microsoft, SAP, Oracle

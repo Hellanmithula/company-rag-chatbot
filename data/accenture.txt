@@ -1,0 +1,29 @@
+COMPANY NAME: Accenture
+
+ABOUT:
+Accenture is a global professional services company providing consulting, strategy, digital, technology, and operations services. It helps businesses become high-performance enterprises.
+
+FOUNDED: 1989
+HEADQUARTERS: Dublin, Ireland
+CEO: Julie Sweet
+
+SERVICES:
+Consulting, Digital Transformation, Technology Services, Strategy, Cloud, Security, AI & Analytics
+
+PRODUCTS:
+Accenture Cloud Platform, myNav, SynOps
+
+INDUSTRIES:
+Banking, Healthcare, Retail, Energy, Telecommunications, Public Services
+
+REVENUE:
+$65 billion (FY 2025)
+
+EMPLOYEES:
+750,000+
+
+GLOBAL PRESENCE:
+120+ countries
+
+AWARDS & PARTNERSHIPS:
+Leader in consulting and IT services, partnerships with Microsoft, Oracle, SAP, Salesforce

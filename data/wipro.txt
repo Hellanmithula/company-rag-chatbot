@@ -1,0 +1,29 @@
+COMPANY NAME: Wipro
+
+ABOUT:
+Wipro is a leading global information technology, consulting, and business process services company. It focuses on helping clients adapt to emerging technologies and digital business models.
+
+FOUNDED: 1945
+HEADQUARTERS: Bangalore, India
+CEO: Thierry Delaporte
+
+SERVICES:
+IT Services, Consulting, Cloud Computing, Cybersecurity, Digital Transformation, Engineering R&D Services
+
+PRODUCTS:
+Wipro HOLMES AI platform, Wipro Digital, Wipro Cloud
+
+INDUSTRIES:
+Banking, Healthcare, Energy, Telecom, Manufacturing, Retail
+
+REVENUE:
+$10 billion (FY 2025)
+
+EMPLOYEES:
+250,000+
+
+GLOBAL PRESENCE:
+60+ countries including USA, UK, Germany, Australia, Japan
+
+AWARDS & PARTNERSHIPS:
+Recognized for innovation in IT services, partnerships with Microsoft, IBM, AWS
